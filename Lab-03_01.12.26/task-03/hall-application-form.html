@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUET Hall Allotment Application Form</title>
+</head>
+
+<body>
+
+    <div align="center">
+
+        <i>"Haven Light is Our Guide"</i>
+
+        <h1>RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY</h1>
+        <h3>RAJSHAHI, BANGLADESH</h3>
+
+        <h2><u>HALL ALLOTMENT APPLICATION FORM</u></h2>
+
+        <hr>
+
+    </div>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information -->
+
+        <fieldset>
+
+            <legend><b>Personal Information</b></legend>
+
+            <p>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                    size="40" required>
+            </p>
+
+            <p>
+                <label for="student_id">Student ID / Roll:</label>
+                <input type="text" id="student_id" name="student_id"
+                    required>
+
+                &nbsp;&nbsp;
+
+                <label for="registration">Registration No:</label>
+                <input type="text" id="registration"
+                    name="registration" required>
+            </p>
+
+            <p>
+                <label for="department">Department:</label>
+
+                <select id="department" name="department" required>
+                    <option value="">-- Select Department --</option>
+                    <option>ETE</option>
+                    <option>EEE</option>
+                    <option>ChE</option>
+                    <option>BECM</option>
+                    <option>CE</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>CME</option>
+                    <option>IPE</option>
+                    <option>MTE</option>
+                    <option>ME</option>
+                    <option>MSE</option>
+                    <option>Architecture</option>
+                    <option>URP</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="session">Academic Session:</label>
+                <input type="text" id="session" name="session"
+                    placeholder="e.g. 2023-2024" required>
+
+                &nbsp;&nbsp;
+
+                <label for="year">Current Year:</label>
+
+                <select id="year" name="year" required>
+                    <option value="">-- Select Year --</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="semester">Current Semester:</label>
+
+                <select id="semester" name="semester" required>
+                    <option value="">-- Select Semester --</option>
+                    <option>ODD</option>
+                    <option>EVEN</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+
+            <p>
+                Gender:
+
+                <input type="radio" id="male"
+                    name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female"
+                    name="gender" value="Female">
+                <label for="female">Female</label>
+            </p>
+
+            <p>
+                <label for="blood">Blood Group:</label>
+
+                <select id="blood" name="blood">
+                    <option value="">-- Select Blood Group --</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Contact Information -->
+
+        <fieldset>
+
+            <legend><b>Contact Information</b></legend>
+
+            <p>
+                <label for="phone">Mobile Number:</label>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="01XXXXXXXXX" required>
+            </p>
+
+            <p>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                    size="40" required>
+            </p>
+
+            <p>
+                <label for="present_address">Present Address:</label>
+                <br><br>
+                <textarea id="present_address"
+                    name="present_address"
+                    rows="3" cols="60" required></textarea>
+            </p>
+
+            <p>
+                <label for="permanent_address">Permanent Address:</label>
+                <br><br>
+                <textarea id="permanent_address"
+                    name="permanent_address"
+                    rows="3" cols="60" required></textarea>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Guardian Information -->
+
+        <fieldset>
+
+            <legend><b>Guardian Information</b></legend>
+
+            <p>
+                <label for="guardian">Guardian's Name:</label>
+                <input type="text" id="guardian"
+                    name="guardian" size="40" required>
+            </p>
+
+            <p>
+                <label for="relation">Relationship with Student:</label>
+                <input type="text" id="relation" name="relation"
+                    required>
+            </p>
+
+            <p>
+                <label for="guardian_phone">
+                    Guardian's Mobile Number:
+                </label>
+
+                <input type="tel" id="guardian_phone"
+                    name="guardian_phone" required>
+            </p>
+
+            <p>
+                <label for="occupation">Guardian's Occupation:</label>
+                <input type="text" id="occupation"
+                    name="occupation">
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Hall Allotment Preferences -->
+
+        <fieldset>
+
+            <legend><b>Hall Allotment Preferences</b></legend>
+
+            <p>
+                <label for="hall">Preferred Hall:</label>
+
+                <select id="hall" name="hall" required>
+
+                    <option value="">-- Select Preferred Hall --</option>
+
+                    <option value="Shahid President Ziaur Rahman Hall">
+                        Shahid President Ziaur Rahman Hall
+                    </option>
+
+                    <option value="Shahid Lt. Selim Hall">
+                        Shahid Lt. Selim Hall
+                    </option>
+
+                    <option value="Sher-e-Bangla A K Fazlul Huq Hall">
+                        Sher-e-Bangla A K Fazlul Huq Hall
+                    </option>
+
+                    <option value="Shahid Abdul Hamid Hall">
+                        Shahid Abdul Hamid Hall
+                    </option>
+
+                    <option value="Shahid Shahidul Islam Hall">
+                        Shahid Shahidul Islam Hall
+                    </option>
+
+                    <option value="Tin Shed Hall (Extension)">
+                        Tin Shed Hall (Extension)
+                    </option>
+
+                    <option value="Male Hall-1">
+                        Male Hall-1
+                    </option>
+
+                    <option value="Male Hall-2">
+                        Male Hall-2
+                    </option>
+
+                    <option value="Male Hall-3">
+                        Male Hall-3
+                    </option>
+
+                    <option value="Female Male Hall-1">
+                        Female Male Hall-1
+                    </option>
+
+                    <option value="Female Male Hall-2">
+                        Female Male Hall-2
+                    </option>
+
+                </select>
+            </p>
+
+            <p>
+                <label for="room_type">Preferred Room Type:</label>
+
+                <select id="room_type" name="room_type" required>
+                    <option value="">-- Select Room Type --</option>
+                    <option>Single Room</option>
+                    <option>Double Room</option>
+                    <option>Triple Sharing</option>
+                    <option>Multiple Sharing</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="reason">Reason for Applying:</label>
+                <br><br>
+
+                <textarea id="reason" name="reason"
+                    rows="5" cols="65"
+                    placeholder="Explain why you need hall accommodation..."
+                    required></textarea>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Declaration -->
+
+        <fieldset>
+
+            <legend><b>Declaration</b></legend>
+
+            <p>
+                <input type="checkbox" id="declaration"
+                    name="declaration" required>
+
+                <label for="declaration">
+                    I hereby declare that all the information provided
+                    above is true and correct to the best of my knowledge.
+                    I agree to abide by all the rules and regulations
+                    of Rajshahi University of Engineering & Technology
+                    and the allocated residential hall.
+                </label>
+            </p>
+
+            <p>
+                <label for="application_date">
+                    Application Date:
+                </label>
+
+                <input type="date" id="application_date"
+                    name="application_date" required>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Submission -->
+
+        <div align="center">
+
+            <input type="submit" value="Submit Application">
+
+            &nbsp;&nbsp;
+
+            <input type="reset" value="Reset Form">
+
+        </div>
+
+        <br><br>
+
+    </form>
+
+    <br>
+
+    <hr>
+
+    <div align="center">
+
+        <p>
+            Rajshahi University of Engineering & Technology (RUET)<br>
+            Kazla, Rajshahi-6204, Bangladesh
+        </p>
+
+    </div>
+
+</body>
+</html>
